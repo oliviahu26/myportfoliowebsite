@@ -29,6 +29,7 @@ const projects = [
       '/images/enchante_accessories/enchante_accessories_PINKYELLOWGRADIENTSET.webp',
       '/images/enchante_accessories/enchante_accessories_Pharmaglow_Facial_Scrub_Duo.webp',
       '/images/enchante_accessories/enchante_accessories_Eco_Harbor_Pastel_Foaming_Soaps.webp',
+      '/images/enchante_accessories/enchante_accessories_Just_For_Girls_Lip_Oils.webp',
     ],
   },
   {
